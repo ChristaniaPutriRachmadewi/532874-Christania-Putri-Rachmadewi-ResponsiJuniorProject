@@ -274,6 +274,7 @@
             Controls.Add(gbPerformance);
             Name = "Form1";
             Text = "Form1";
+            Load += Form1_Load;
             gbDevData.ResumeLayout(false);
             gbDevData.PerformLayout();
             gbData.ResumeLayout(false);
